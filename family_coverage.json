@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-edc16-tuning-software",
     "https://www.aesoftech.eu/bosch-edc16-tuning-software"
   ],
-  "matched_variants_count": 486,
+  "matched_variants_count": 489,
   "brands": {
     "BMW": [
       "EDC16+C35",
@@ -591,6 +591,9 @@
     "CASE IH": [
       "EDC16C39"
     ],
+    "YANMAR": [
+      "EDC16C1"
+    ],
     "DAF": [
       "EDC16C39"
     ],
@@ -608,6 +611,10 @@
     ],
     "FPT INDUSTRIAL": [
       "EDC16C39"
+    ],
+    "DEUTZ": [
+      "EDC16U40",
+      "EDC16UC40"
     ],
     "RENAULT TRUCKS": [
       "EDC16C41"
