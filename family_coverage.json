@@ -14,6 +14,75 @@
   ],
   "matched_variants_count": 489,
   "brands": {
+    "PEUGEOT": [
+      "EDC16C0",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16CP34",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16U31"
+    ],
+    "ABARTH": [
+      "EDC16C39"
+    ],
+    "ALFA ROMEO": [
+      "EDC16C31-CP31",
+      "EDC16C34",
+      "EDC16C39",
+      "EDC16C8",
+      "EDC16C9",
+      "EDC16U31",
+      "EDC16V2"
+    ],
+    "AUDI": [
+      "EDC16+ U31-U3",
+      "EDC16+ U31-U34",
+      "EDC16C0",
+      "EDC16C1",
+      "EDC16C10",
+      "EDC16C2",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C35",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C4",
+      "EDC16C7",
+      "EDC16C8",
+      "EDC16C9",
+      "EDC16CAN",
+      "EDC16CP31",
+      "EDC16CP34",
+      "EDC16CP35",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16CP42",
+      "EDC16U-2.1",
+      "EDC16U1",
+      "EDC16U2",
+      "EDC16U3",
+      "EDC16U31-34",
+      "EDC16U3X",
+      "EDC16UC40",
+      "EDC16V2"
+    ],
+    "ALPINA": [
+      "EDC16C31"
+    ],
+    "OPEL": [
+      "EDC16C3",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C9",
+      "EDC16CP33"
+    ],
     "BMW": [
       "EDC16+C35",
       "EDC16C1",
@@ -30,16 +99,162 @@
       "EDC16CP39",
       "EDC16XY"
     ],
-    "FIAT": [
+    "BENTLEY": [
+      "EDC16+ CP34",
+      "EDC16+ U31-U3",
+      "EDC16+ U31-U34",
+      "EDC16C0",
+      "EDC16C1",
+      "EDC16C10",
+      "EDC16C2",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C35",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C4",
+      "EDC16C7",
+      "EDC16C8",
+      "EDC16C9",
+      "EDC16CAN",
+      "EDC16CP31",
+      "EDC16CP34",
+      "EDC16CP35",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16CP42",
+      "EDC16U-2.1",
+      "EDC16U1",
+      "EDC16U2",
+      "EDC16U3",
+      "EDC16U31-34",
+      "EDC16U3X",
+      "EDC16UC40",
+      "EDC16V2"
+    ],
+    "CHEVROLET": [
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C42",
+      "EDC16C9",
+      "EDC16CP33"
+    ],
+    "CITROËN": [
+      "EDC16C0",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C39",
+      "EDC16CP34",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16U31"
+    ],
+    "CADILLAC": [
+      "EDC16C39"
+    ],
+    "CHRYSLER": [
+      "EDC16+ U31",
       "EDC16C31-CP31",
       "EDC16C34",
       "EDC16C39",
       "EDC16C8",
       "EDC16C9",
-      "EDC16U31",
+      "EDC16U34",
       "EDC16V2"
     ],
-    "ALFA ROMEO": [
+    "JEEP": [
+      "EDC16+ U31",
+      "EDC16C31-CP31",
+      "EDC16C34",
+      "EDC16C39",
+      "EDC16C8",
+      "EDC16C9",
+      "EDC16U34",
+      "EDC16V2"
+    ],
+    "CUPRA": [
+      "EDC16+ CP34",
+      "EDC16+ U31-U3",
+      "EDC16+ U31-U34",
+      "EDC16C0",
+      "EDC16C1",
+      "EDC16C10",
+      "EDC16C2",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C35",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C4",
+      "EDC16C7",
+      "EDC16C8",
+      "EDC16C9",
+      "EDC16CAN",
+      "EDC16CP31",
+      "EDC16CP34",
+      "EDC16CP35",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16CP42",
+      "EDC16U-2.1",
+      "EDC16U1",
+      "EDC16U2",
+      "EDC16U3",
+      "EDC16U31-34",
+      "EDC16U3X",
+      "EDC16UC40",
+      "EDC16V2"
+    ],
+    "DACIA": [
+      "EDC16C3",
+      "EDC16C36",
+      "EDC16C41",
+      "EDC16CP33",
+      "EDC16CP42"
+    ],
+    "VAUXHALL": [
+      "EDC16C3",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C9",
+      "EDC16CP33"
+    ],
+    "DS": [
+      "EDC16C0",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C39",
+      "EDC16CP34",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16U31"
+    ],
+    "MERCEDES-BENZ": [
+      "EDC16C0",
+      "EDC16C2",
+      "EDC16C2-C31",
+      "EDC16C31",
+      "EDC16C31-CP31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C6",
+      "EDC16CP3",
+      "EDC16CP31",
+      "EDC16CP36"
+    ],
+    "FIAT": [
       "EDC16C31-CP31",
       "EDC16C34",
       "EDC16C39",
@@ -57,29 +272,6 @@
       "EDC16U31",
       "EDC16V2"
     ],
-    "JEEP": [
-      "EDC16+ U31",
-      "EDC16C31-CP31",
-      "EDC16C34",
-      "EDC16C39",
-      "EDC16C8",
-      "EDC16C9",
-      "EDC16U34",
-      "EDC16V2"
-    ],
-    "ABARTH": [
-      "EDC16C39"
-    ],
-    "CHRYSLER": [
-      "EDC16+ U31",
-      "EDC16C31-CP31",
-      "EDC16C34",
-      "EDC16C39",
-      "EDC16C8",
-      "EDC16C9",
-      "EDC16U34",
-      "EDC16V2"
-    ],
     "FORD": [
       "EDC16C2",
       "EDC16C3",
@@ -87,6 +279,9 @@
       "EDC16C34",
       "EDC16C7",
       "EDC16CP39"
+    ],
+    "GMC": [
+      "EDC16C31"
     ],
     "HONDA": [
       "EDC16C1-7",
@@ -98,36 +293,73 @@
       "EDC16C39",
       "EDC16CP34"
     ],
+    "HOLDEN": [
+      "EDC16C39"
+    ],
     "KIA": [
       "EDC16C39",
       "EDC16CP34"
     ],
-    "LAND ROVER": [
-      "EDC16CP39"
+    "INFINITI": [
+      "EDC16C3",
+      "EDC16C36",
+      "EDC16C41",
+      "EDC16CP33",
+      "EDC16CP42"
     ],
     "JAGUAR": [
       "EDC16CP39"
+    ],
+    "LAND ROVER": [
+      "EDC16CP39"
+    ],
+    "LDV": [
+      "EDC16C39"
+    ],
+    "LAMBORGHINI": [
+      "EDC16+ CP34",
+      "EDC16+ U31-U3",
+      "EDC16+ U31-U34",
+      "EDC16C0",
+      "EDC16C1",
+      "EDC16C10",
+      "EDC16C2",
+      "EDC16C3",
+      "EDC16C31",
+      "EDC16C32",
+      "EDC16C34",
+      "EDC16C35",
+      "EDC16C36",
+      "EDC16C39",
+      "EDC16C4",
+      "EDC16C7",
+      "EDC16C8",
+      "EDC16C9",
+      "EDC16CAN",
+      "EDC16CP31",
+      "EDC16CP34",
+      "EDC16CP35",
+      "EDC16CP36",
+      "EDC16CP39",
+      "EDC16CP42",
+      "EDC16U-2.1",
+      "EDC16U1",
+      "EDC16U2",
+      "EDC16U3",
+      "EDC16U31-34",
+      "EDC16U3X",
+      "EDC16UC40",
+      "EDC16V2"
+    ],
+    "LEXUS": [
+      "EDC16C10",
+      "EDC16C31"
     ],
     "MAZDA": [
       "EDC16C3",
       "EDC16C31",
       "EDC16C34",
       "EDC16C7"
-    ],
-    "MERCEDES-BENZ": [
-      "EDC16C0",
-      "EDC16C2",
-      "EDC16C2-C31",
-      "EDC16C31",
-      "EDC16C31-CP31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C6",
-      "EDC16CP3",
-      "EDC16CP31",
-      "EDC16CP36"
     ],
     "SMART": [
       "EDC16C0",
@@ -167,80 +399,6 @@
       "EDC16CP39",
       "EDC16U31"
     ],
-    "OPEL": [
-      "EDC16C3",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C9",
-      "EDC16CP33"
-    ],
-    "CHEVROLET": [
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C42",
-      "EDC16C9",
-      "EDC16CP33"
-    ],
-    "VAUXHALL": [
-      "EDC16C3",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C9",
-      "EDC16CP33"
-    ],
-    "PEUGEOT": [
-      "EDC16C0",
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16CP34",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16U31"
-    ],
-    "CITROËN": [
-      "EDC16C0",
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C39",
-      "EDC16CP34",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16U31"
-    ],
-    "DS": [
-      "EDC16C0",
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C39",
-      "EDC16CP34",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16U31"
-    ],
-    "RENAULT": [
-      "EDC16C3",
-      "EDC16C36",
-      "EDC16C41",
-      "EDC16CP33",
-      "EDC16CP42"
-    ],
-    "DACIA": [
-      "EDC16C3",
-      "EDC16C36",
-      "EDC16C41",
-      "EDC16CP33",
-      "EDC16CP42"
-    ],
     "NISSAN": [
       "EDC16C3",
       "EDC16C36",
@@ -249,72 +407,8 @@
       "EDC16CP34",
       "EDC16CP42"
     ],
-    "INFINITI": [
-      "EDC16C3",
-      "EDC16C36",
-      "EDC16C41",
-      "EDC16CP33",
-      "EDC16CP42"
-    ],
-    "ALPINE": [
-      "EDC16C3",
-      "EDC16C36",
-      "EDC16C41",
-      "EDC16CP33",
-      "EDC16CP42"
-    ],
-    "SUZUKI": [
-      "EDC16C3",
-      "EDC16C34",
-      "EDC16C36",
-      "EDC16C39"
-    ],
-    "TOYOTA": [
-      "EDC16C10",
-      "EDC16C31"
-    ],
-    "LEXUS": [
-      "EDC16C10",
-      "EDC16C31"
-    ],
-    "VOLKSWAGEN": [
-      "EDC16+",
+    "PORSCHE": [
       "EDC16+ CP34",
-      "EDC16+ U31-U3",
-      "EDC16C0",
-      "EDC16C1",
-      "EDC16C10",
-      "EDC16C2",
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C35",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C4",
-      "EDC16C7",
-      "EDC16C8",
-      "EDC16C9",
-      "EDC16CP31",
-      "EDC16CP34",
-      "EDC16CP35",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16CP42",
-      "EDC16U-2.1",
-      "EDC16U1",
-      "EDC16U2",
-      "EDC16U3",
-      "EDC16U31",
-      "EDC16U31-34",
-      "EDC16U31-U34",
-      "EDC16U34",
-      "EDC16U3X",
-      "EDC16UC40",
-      "EDC16V2"
-    ],
-    "AUDI": [
       "EDC16+ U31-U3",
       "EDC16+ U31-U34",
       "EDC16C0",
@@ -347,6 +441,27 @@
       "EDC16U3X",
       "EDC16UC40",
       "EDC16V2"
+    ],
+    "RENAULT": [
+      "EDC16C3",
+      "EDC16C36",
+      "EDC16C41",
+      "EDC16CP33",
+      "EDC16CP42"
+    ],
+    "ALPINE": [
+      "EDC16C3",
+      "EDC16C36",
+      "EDC16C41",
+      "EDC16CP33",
+      "EDC16CP42"
+    ],
+    "ROVER": [
+      "EDC16CP39"
+    ],
+    "SAAB": [
+      "EDC16+ C39",
+      "EDC16C9"
     ],
     "SEAT": [
       "EDC16+ CP34",
@@ -419,115 +534,23 @@
       "EDC16UC40",
       "EDC16V2"
     ],
-    "CUPRA": [
-      "EDC16+ CP34",
-      "EDC16+ U31-U3",
-      "EDC16+ U31-U34",
-      "EDC16C0",
-      "EDC16C1",
-      "EDC16C10",
-      "EDC16C2",
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C35",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C4",
-      "EDC16C7",
-      "EDC16C8",
-      "EDC16C9",
-      "EDC16CAN",
-      "EDC16CP31",
-      "EDC16CP34",
-      "EDC16CP35",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16CP42",
-      "EDC16U-2.1",
-      "EDC16U1",
-      "EDC16U2",
-      "EDC16U3",
-      "EDC16U31-34",
-      "EDC16U3X",
-      "EDC16UC40",
-      "EDC16V2"
+    "SUBARU": [
+      "EDC16C34"
     ],
-    "PORSCHE": [
-      "EDC16+ CP34",
-      "EDC16+ U31-U3",
-      "EDC16+ U31-U34",
-      "EDC16C0",
-      "EDC16C1",
-      "EDC16C10",
-      "EDC16C2",
+    "SUZUKI": [
       "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
       "EDC16C34",
-      "EDC16C35",
       "EDC16C36",
-      "EDC16C39",
-      "EDC16C4",
-      "EDC16C7",
-      "EDC16C8",
-      "EDC16C9",
-      "EDC16CAN",
-      "EDC16CP31",
-      "EDC16CP34",
-      "EDC16CP35",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16CP42",
-      "EDC16U-2.1",
-      "EDC16U1",
-      "EDC16U2",
-      "EDC16U3",
-      "EDC16U31-34",
-      "EDC16U3X",
-      "EDC16UC40",
-      "EDC16V2"
+      "EDC16C39"
     ],
-    "LAMBORGHINI": [
-      "EDC16+ CP34",
-      "EDC16+ U31-U3",
-      "EDC16+ U31-U34",
-      "EDC16C0",
-      "EDC16C1",
+    "TOYOTA": [
       "EDC16C10",
-      "EDC16C2",
-      "EDC16C3",
-      "EDC16C31",
-      "EDC16C32",
-      "EDC16C34",
-      "EDC16C35",
-      "EDC16C36",
-      "EDC16C39",
-      "EDC16C4",
-      "EDC16C7",
-      "EDC16C8",
-      "EDC16C9",
-      "EDC16CAN",
-      "EDC16CP31",
-      "EDC16CP34",
-      "EDC16CP35",
-      "EDC16CP36",
-      "EDC16CP39",
-      "EDC16CP42",
-      "EDC16U-2.1",
-      "EDC16U1",
-      "EDC16U2",
-      "EDC16U3",
-      "EDC16U31-34",
-      "EDC16U3X",
-      "EDC16UC40",
-      "EDC16V2"
+      "EDC16C31"
     ],
-    "BENTLEY": [
+    "VOLKSWAGEN": [
+      "EDC16+",
       "EDC16+ CP34",
       "EDC16+ U31-U3",
-      "EDC16+ U31-U34",
       "EDC16C0",
       "EDC16C1",
       "EDC16C10",
@@ -543,7 +566,6 @@
       "EDC16C7",
       "EDC16C8",
       "EDC16C9",
-      "EDC16CAN",
       "EDC16CP31",
       "EDC16CP34",
       "EDC16CP35",
@@ -554,7 +576,10 @@
       "EDC16U1",
       "EDC16U2",
       "EDC16U3",
+      "EDC16U31",
       "EDC16U31-34",
+      "EDC16U31-U34",
+      "EDC16U34",
       "EDC16U3X",
       "EDC16UC40",
       "EDC16V2"
@@ -563,44 +588,7 @@
       "EDC16C31",
       "EDC16C34"
     ],
-    "SAAB": [
-      "EDC16+ C39",
-      "EDC16C9"
-    ],
-    "LDV": [
-      "EDC16C39"
-    ],
-    "SUBARU": [
-      "EDC16C34"
-    ],
-    "CADILLAC": [
-      "EDC16C39"
-    ],
-    "ROVER": [
-      "EDC16CP39"
-    ],
-    "ALPINA": [
-      "EDC16C31"
-    ],
-    "HOLDEN": [
-      "EDC16C39"
-    ],
-    "GMC": [
-      "EDC16C31"
-    ],
     "CASE IH": [
-      "EDC16C39"
-    ],
-    "YANMAR": [
-      "EDC16C1"
-    ],
-    "DAF": [
-      "EDC16C39"
-    ],
-    "MITSUBISHI FUSO": [
-      "EDC16C31"
-    ],
-    "IVECO": [
       "EDC16C39"
     ],
     "NEW HOLLAND": [
@@ -612,24 +600,36 @@
     "FPT INDUSTRIAL": [
       "EDC16C39"
     ],
+    "DAF": [
+      "EDC16C39"
+    ],
     "DEUTZ": [
       "EDC16U40",
       "EDC16UC40"
     ],
-    "RENAULT TRUCKS": [
-      "EDC16C41"
-    ],
     "FENDT": [
       "EDC7UC31-EDC16U40"
     ],
-    "VOLKSWAGEN TRUCKS": [
-      "EDC16"
-    ],
-    "MULTICAR": [
+    "IVECO": [
       "EDC16C39"
     ],
     "KATO": [
       "EDC16C31"
+    ],
+    "MITSUBISHI FUSO": [
+      "EDC16C31"
+    ],
+    "MULTICAR": [
+      "EDC16C39"
+    ],
+    "RENAULT TRUCKS": [
+      "EDC16C41"
+    ],
+    "VOLKSWAGEN TRUCKS": [
+      "EDC16"
+    ],
+    "YANMAR": [
+      "EDC16C1"
     ]
   }
 }
