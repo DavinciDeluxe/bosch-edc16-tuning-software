@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-edc16-tuning-software",
     "https://www.aesoftech.eu/bosch-edc16-tuning-software"
   ],
-  "matched_variants_count": 489,
+  "matched_variants_count": 490,
   "brands": {
     "PEUGEOT": [
       "EDC16C0",
@@ -92,9 +92,9 @@
       "EDC16XY"
     ],
     "MINI": [
+      "EDC16+C35",
       "EDC16C1",
       "EDC16C31",
-      "EDC16C35",
       "EDC16CP35",
       "EDC16CP39",
       "EDC16XY"
@@ -217,6 +217,7 @@
       "EDC16C3",
       "EDC16C36",
       "EDC16C41",
+      "EDC16CP31",
       "EDC16CP33",
       "EDC16CP42"
     ],
@@ -304,6 +305,7 @@
       "EDC16C3",
       "EDC16C36",
       "EDC16C41",
+      "EDC16CP31",
       "EDC16CP33",
       "EDC16CP42"
     ],
@@ -403,6 +405,7 @@
       "EDC16C3",
       "EDC16C36",
       "EDC16C41",
+      "EDC16CP31",
       "EDC16CP33",
       "EDC16CP34",
       "EDC16CP42"
@@ -446,6 +449,7 @@
       "EDC16C3",
       "EDC16C36",
       "EDC16C41",
+      "EDC16CP31",
       "EDC16CP33",
       "EDC16CP42"
     ],
@@ -453,6 +457,7 @@
       "EDC16C3",
       "EDC16C36",
       "EDC16C41",
+      "EDC16CP31",
       "EDC16CP33",
       "EDC16CP42"
     ],
@@ -500,7 +505,6 @@
     ],
     "SKODA": [
       "EDC16+ CP34",
-      "EDC16+ U31",
       "EDC16+ U31-U3",
       "EDC16+ U31-U34",
       "EDC16C0",
@@ -603,10 +607,6 @@
     "DAF": [
       "EDC16C39"
     ],
-    "DEUTZ": [
-      "EDC16U40",
-      "EDC16UC40"
-    ],
     "FENDT": [
       "EDC7UC31-EDC16U40"
     ],
@@ -627,9 +627,6 @@
     ],
     "VOLKSWAGEN TRUCKS": [
       "EDC16"
-    ],
-    "YANMAR": [
-      "EDC16C1"
     ]
   }
 }
