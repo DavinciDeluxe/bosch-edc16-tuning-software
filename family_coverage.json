@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-edc16-tuning-software",
     "https://www.aesoftech.eu/bosch-edc16-tuning-software"
   ],
-  "matched_variants_count": 490,
+  "matched_variants_count": 492,
   "brands": {
     "PEUGEOT": [
       "EDC16C0",
@@ -298,6 +298,10 @@
       "EDC16C39"
     ],
     "KIA": [
+      "EDC16C39",
+      "EDC16CP34"
+    ],
+    "GENESIS": [
       "EDC16C39",
       "EDC16CP34"
     ],
